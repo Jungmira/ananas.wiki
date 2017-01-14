@@ -1,9 +1,12 @@
-# github
-가입,프로젝트만들기
-git commit --global user.email "사용하는 e메일"  
-git commit --global user.name "사용하는 이름"
-git add --all)
-git commit -m " "
+#github 연동 전에
+
+* [github](https://github.com/)가입,프로젝트만들기
+* git commit --global user.email "사용하는 e메일"  
+* git commit --global user.name "사용하는 이름"
+* git add --all)
+* git commit -m " "
+
+##github 저장소 연동
 
 프로젝트만들면 제일 먼저 뜨는 창 부분복사
 엔터 누르면 아이디,비밀번호 쓰는 창이 뜬다
