@@ -13,6 +13,14 @@
 맞게 쓰고 홈페이지 새로 고침
 git clone쓰고 옆에 주소 복사 후 붙여넣기 엔터
 
+> …or create a new repository on the command line
+
+> echo "# ex1111" >> README.md
+> git init
+> git add README.md
+> git commit -m "first commit"
+> git remote add origin https://github.com/Jungmira/ex1111.git
+> git push -u origin master
 
 
 참고
