@@ -10,3 +10,19 @@ git commit -m " "
 맞게 쓰고 홈페이지 새로 고침
 git clone쓰고 옆에 주소 복사 후 붙여넣기 엔터
 
+
+
+참고
+* [ github 사이트로 데이터 연동(업로드)](http://uiandwe.tistory.com/803)
+* [git - 간편 안내서](https://rogerdudler.github.io/git-guide/index.ko.html)
+* [Git 서버 - 서버에 Git 설치하기](https://git-scm.com/book/ko/v2/Git-%EC%84%9C%EB%B2%84-%EC%84%9C%EB%B2%84%EC%97%90-Git-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0#_git_on_the_server)
+
+### 오류나는 경우
+
+도움되는 사이트
+* [ fatal: remote origin is already exists
+[출처] [github] 로컬 프로젝트 github 프로젝트로 등록하기|작성자 고민덩어리](#  Wep Study  ****  ##  git 명령어 * [[저장소생성]] * [[버전만들기]] * [[ATOME]])
+* [Permission denied (publickey). git push error  출처: http://uiandwe.tistory.com/992 [조아하는모든것]](http://uiandwe.tistory.com/992)
+* [[Git] fatal: Could not read from remote repository. Please make sure you have the correct access rights and the repository exists](http://sukill.tistory.com/10)
+* [Permission denied (publickey). git push error [출처] Permission denied (publickey). git push error|작성자 Junee01](http://blog.naver.com/potter777777/220739498177)
+* [Permission denied (publickey)](Permission denied (publickey).)[Permission denied (publickey).](http://acet.pe.kr/500)
