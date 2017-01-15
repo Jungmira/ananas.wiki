@@ -12,26 +12,22 @@
 * 엔터 누르면 아이디,비밀번호 쓰는 창이 뜬다
 * 맞게 쓰고 홈페이지 새로 고침
 * git clone쓰고 옆에 주소 복사 후 붙여넣기 엔터
+```
+ …or create a new repository on the command line
+ echo "# ex1111" >> README.md
+ git init
+ git add README.md
+ git commit -m "first commit"
 
-> …or create a new repository on the command line
-
-> echo "# ex1111" >> README.md
-
-> git init
-
-> git add README.md
-
-> git commit -m "first commit"
-
-> git remote add origin https://github.com/github아이디/프로젝터이름.git
-
-> git push -u origin master
-
+ git remote add origin https://github.com/github아이디/프로젝터이름.git
+ git push -u origin master
+```
 
 참고
 * [ github 사이트로 데이터 연동(업로드)](http://uiandwe.tistory.com/803)
 * [git - 간편 안내서](https://rogerdudler.github.io/git-guide/index.ko.html)
 * [Git 서버 - 서버에 Git 설치하기](https://git-scm.com/book/ko/v2/Git-%EC%84%9C%EB%B2%84-%EC%84%9C%EB%B2%84%EC%97%90-Git-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0#_git_on_the_server)
+* [생활코딩](https://opentutorials.org/course/1492/8039)
 
 ### 오류나는 경우
 
