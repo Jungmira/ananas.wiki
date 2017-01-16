@@ -4,6 +4,7 @@
 <input type="text"> 한 줄 입력
 <input type="password">**표시되게
 <input type="radio">단일선택
+name="000" 000값 똑같이 넣어주면 단일선택
 <input type="checkbox">다중선택
 <input type="file">파일올릴때 찾는 형식
 <input type="button">범용버튼
@@ -22,6 +23,7 @@ name은 전송될 때 값앞에 지정해 주는 것이고 000글씨쓸때 없�
 파이어폭스에서 html validator다운
 마우스왼쪽 소스보기
 
+<form>get방식은 연동되는 페이지에 ?뒤로 나와서 보안에 문제 있으므로 
 
 
 ```
